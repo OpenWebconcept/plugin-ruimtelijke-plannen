@@ -1,3 +1,7 @@
+## Version 1.1.0
+
+- (chore): declare Meta Box in the `Requires Plugins` plugin header
+
 ## Version 1.0.3
 
 - (feat): Check alternative filename for MetaBox Group dependency
