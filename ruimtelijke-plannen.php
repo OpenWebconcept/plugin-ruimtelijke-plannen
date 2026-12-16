@@ -4,7 +4,7 @@
  * Plugin Name:       Yard | Ruimtelijke plannen
  * Plugin URI:        https://www.openwebconcept.nl/
  * Description:       Plugin enables CPT 'Spatial plans' and API endpoints including filtering based on taxonomy 'show-on'.
- * Version:           1.0.4
+ * Version:           1.1.0
  * Requires Plugins:  meta-box
  * Author:            Yard | Digital Agency
  * Author URI:        https://www.yard.nl/
